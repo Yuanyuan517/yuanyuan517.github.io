@@ -20,6 +20,10 @@ with Claudia Archetti and Ivana Ljubić
 
 ## Working Papers
 
+**Dynamic Optimization of Free-Shipping Thresholds for On-Demand Delivery Platforms**  
+with Yossiri Adulyasak, and Jean-François Cordeau 
+Working paper.
+
 **[Element Selection and Routing for Experiential Service Design: Experience Formation and Stochastic Optimization](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7223798)**  
 with Qiuwei Guo, Yifu Li, and Lindong Liu  
 Working paper.
